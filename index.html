@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КиберЩит</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>КиберЩит</h1>
+        <p>Проверь, насколько ты защищён в интернете</p>
+    </header>
+
+   <main>
+   <div id="intro">
+    <p>Твоя безопасность в интернете начинается с знаний.</p>
+
+    <button onclick="showThreats()">Изучи интернет-угрозы</button>
+    <button onclick="startQuiz()">Проверить знания</button>
+</div><div id="threats-area" hidden>
+    <h2>Основные интернет-угрозы</h2>
+
+    <div class="threat-card">
+    <h3>Фишинг</h3>
+    <p>Это способ обмана, при котором злоумышленники пытаются получить личные данные с помощью поддельных сайтов и сообщений.</p>
+
+    <p class="threat-example"><b>Пример ситуации:</b> тебе приходит сообщение: «Твой аккаунт будет заблокирован! Перейди по ссылке, чтобы его сохранить».</p>
+
+    <p class="threat-advice"><b>Как поступить:</b> не переходить по ссылке, не вводить пароль и проверить информацию через официальный сайт или приложение.</p>
+</div>
+
+<div class="threat-card">
+    <h3>Интернет-мошенничество</h3>
+    <p>Это обман в интернете с целью получить деньги или личную информацию пользователя.</p>
+
+    <p class="threat-example"><b>Пример ситуации:</b> незнакомец предлагает купить популярную игру или устройство по подозрительно низкой цене и просит перевести деньги заранее.</p>
+
+    <p class="threat-advice"><b>Как поступить:</b> не переводить деньги незнакомцам, проверить продавца и обсудить покупку со взрослым, которому доверяешь.</p>
+</div>
+
+<div class="threat-card">
+    <h3>Кража аккаунтов</h3>
+    <p>Это получение посторонними людьми доступа к чужим учётным записям.</p>
+
+    <p class="threat-example"><b>Пример ситуации:</b> тебе предлагают внутриигровые бонусы в обмен на логин и пароль от аккаунта.</p>
+
+    <p class="threat-advice"><b>Как поступить:</b> никому не сообщать пароль, использовать двухфакторную аутентификацию и не вводить данные на подозрительных сайтах.</p>
+</div>
+
+<div class="threat-card">
+    <h3>Утечка личных данных</h3>
+    <p>Это распространение личной информации без согласия её владельца.</p>
+
+    <p class="threat-example"><b>Пример ситуации:</b> ты публикуешь фотографию, на которой видны адрес дома, название школы или другие личные сведения.</p>
+
+    <p class="threat-advice"><b>Как поступить:</b> не публиковать личную информацию в открытом доступе и проверять настройки конфиденциальности.</p>
+</div>
+
+    <button onclick="backToHome()">Вернуться на главную</button>
+</div>
+
+    <div id="quiz-area" hidden>
+        <p id="question-number"></p>
+
+        <div class="progress">
+            <div id="progress-fill"></div>
+        </div>
+
+        <h2 id="question-text"></h2>
+
+        <div id="answers"></div>
+
+        <button id="next-button" onclick="nextQuestion()" hidden>
+            Далее
+        </button>
+    </div>
+
+   <div id="result-area" hidden>
+    <h2>Тест завершён!</h2>
+    <h2>Результаты тестирования</h2>
+
+    <p id="score-text"></p>
+
+    <div class="result-progress">
+        <div id="result-progress-fill"></div>
+    </div>
+
+    <p id="recommendation"></p>
+
+    <button onclick="restartQuiz()">Пройти ещё раз</button>
+    <button onclick="backToHome()">На главную</button>
+</div>
+</main>
+    <script src="script.js"></script>
+</body>
+</html>
