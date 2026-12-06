@@ -271,3 +271,79 @@ button:hover {
         width: 100%;
     }
 }
+
+#review-area {
+    margin-top: 25px;
+    text-align: left;
+}
+
+#review-area h3 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.review-card {
+    background: #f5f7fb;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.review-card h4 {
+    margin-top: 0;
+}
+
+.review-card p {
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+#review-area > p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* Улучшенное оформление разбора результатов */
+
+#review-area {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #DCE7F5;
+}
+
+#review-area h3 {
+    color: #45669F;
+    margin-top: 25px;
+    margin-bottom: 18px;
+}
+
+.review-card {
+    background-color: #F7F9FD;
+    border: 1px solid #E1E8F2;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 18px;
+}
+
+.review-card h4 {
+    color: #45669F;
+    margin-bottom: 14px;
+}
+
+.review-card p {
+    line-height: 1.6;
+    margin: 12px 0;
+}
+
+.review-card p:last-child {
+    background-color: #EAF3FC;
+    padding: 12px;
+    border-radius: 9px;
+}
+
+#review-area > p {
+    background-color: #EDF5FF;
+    padding: 14px;
+    border-radius: 10px;
+    line-height: 1.6;
+}
